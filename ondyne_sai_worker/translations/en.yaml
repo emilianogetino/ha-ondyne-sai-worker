@@ -1,0 +1,40 @@
+configuration:
+  device:
+    name: UPS Serial Port (USB-RS232)
+    description: Select the FTDI adapter connected to the Ondyne LP970707 board (e.g. /dev/serial/by-id/usb-FTDI_...).
+  mqtt_host:
+    name: MQTT Broker Host
+    description: Hostname or IP address of the Mosquitto broker (default core-mosquitto).
+  mqtt_port:
+    name: MQTT Port
+    description: TCP port of the MQTT broker (default 1883).
+  mqtt_user:
+    name: MQTT Username
+    description: Username configured in Home Assistant for Mosquitto authentication.
+  mqtt_password:
+    name: MQTT Password
+    description: Password for the MQTT user.
+  mqtt_base_topic:
+    name: MQTT Base Topic
+    description: Base topic path used to publish /atributos and /status (default sai/chloride_ups).
+  mqtt_discovery_prefix:
+    name: MQTT Discovery Prefix
+    description: Home Assistant MQTT Discovery prefix (default homeassistant).
+  vbat_min:
+    name: Minimum Battery Voltage (0 %)
+    description: DC battery voltage representing 0 % charge (default 21.6 V).
+  vbat_max:
+    name: Maximum Battery Voltage (100 %)
+    description: DC battery voltage representing 100 % float charge (default 27.5 V).
+  factor_potencia_w:
+    name: Power Factor (W per LOAD unit)
+    description: Estimated watts per integer step of the 0xE7 LOAD register (default 45 W).
+  poll_interval:
+    name: Polling Pause Interval (seconds)
+    description: Pause in seconds after completing each 10-command RS-232 cycle (default 1 s).
+  diagnostic_interval:
+    name: Diagnostic Log Interval (seconds)
+    description: Interval for the periodic DIAGNOSTICO health summary line (default 60 s).
+  debug_serial:
+    name: Serial Debug Mode (HEX frames)
+    description: When enabled, logs every TX/RX frame in hexadecimal (default false).

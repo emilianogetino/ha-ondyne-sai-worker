@@ -1,0 +1,40 @@
+configuration:
+  device:
+    name: Puerto serie del SAI (USB-RS232)
+    description: Selecciona el adaptador FTDI conectado a la placa Ondyne LP970707 (ej. /dev/serial/by-id/usb-FTDI_...).
+  mqtt_host:
+    name: Servidor MQTT (Host)
+    description: Nombre del host o direccion IP del broker Mosquitto (por defecto core-mosquitto).
+  mqtt_port:
+    name: Puerto MQTT
+    description: Puerto TCP del broker MQTT (por defecto 1883).
+  mqtt_user:
+    name: Usuario MQTT
+    description: Nombre de usuario configurado en Home Assistant para autenticar en Mosquitto.
+  mqtt_password:
+    name: Contrasena MQTT
+    description: Contrasena del usuario MQTT para publicar los estados y atributos del SAI.
+  mqtt_base_topic:
+    name: Topico base MQTT
+    description: Ruta base donde se publicaran /atributos y /status (por defecto sai/chloride_ups).
+  mqtt_discovery_prefix:
+    name: Prefijo de MQTT Discovery
+    description: Prefijo de autodescubrimiento de Home Assistant (por defecto homeassistant).
+  vbat_min:
+    name: Voltaje minimo de bateria (0 %)
+    description: Tension DC de bateria considerada 0 % de carga (por defecto 21.6 V).
+  vbat_max:
+    name: Voltaje maximo de bateria (100 %)
+    description: Tension DC de bateria considerada 100 % de carga en flotacion (por defecto 27.5 V).
+  factor_potencia_w:
+    name: Factor de potencia (W por unidad LOAD)
+    description: Vatios estimados por cada punto de carga del registro 0xE7 (por defecto 45 W).
+  poll_interval:
+    name: Pausa entre ciclos de lectura (segundos)
+    description: Segundos de espera tras completar los 10 comandos RS-232 (por defecto 1 s).
+  diagnostic_interval:
+    name: Intervalo de resumen en registro (segundos)
+    description: Frecuencia de la linea DIAGNOSTICO en el registro del complemento (por defecto 60 s).
+  debug_serial:
+    name: Modo depuracion serie (tramas HEX)
+    description: Si se activa, muestra en el registro cada trama TX/RX en hexadecimal (desactivado por defecto).

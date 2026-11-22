@@ -1,0 +1,44 @@
+name: "Ondyne SAI RS-232 Worker"
+version: "2.8.1"
+slug: "ondyne_sai_worker"
+description: "Worker persistente, configurable, aislado y autónomo con MQTT Discovery integrado para SAI Chloride Ondyne por RS-232"
+
+arch:
+  - amd64
+  - aarch64
+
+startup: application
+boot: auto
+restart: always
+init: false
+uart: true
+
+options:
+  device: null
+  mqtt_host: "core-mosquitto"
+  mqtt_port: 1883
+  mqtt_user: null
+  mqtt_password: null
+  mqtt_base_topic: "sai/chloride_ups"
+  mqtt_discovery_prefix: "homeassistant"
+  vbat_min: 21.6
+  vbat_max: 27.5
+  factor_potencia_w: 45
+  poll_interval: 1
+  diagnostic_interval: 60
+  debug_serial: false
+
+schema:
+  device: "device(subsystem=tty)"
+  mqtt_host: str
+  mqtt_port: port
+  mqtt_user: str
+  mqtt_password: password
+  mqtt_base_topic: str
+  mqtt_discovery_prefix: str
+  vbat_min: "float(10.0,30.0)"
+  vbat_max: "float(12.0,35.0)"
+  factor_potencia_w: "int(1,500)"
+  poll_interval: "int(1,60)"
+  diagnostic_interval: "int(10,3600)"
+  debug_serial: bool
