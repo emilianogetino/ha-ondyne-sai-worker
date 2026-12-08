@@ -1,5 +1,5 @@
 name: "Ondyne SAI RS-232 Worker"
-version: "2.8.1"
+version: "2.8.2"
 slug: "ondyne_sai_worker"
 description: "Worker persistente, configurable, aislado y autónomo con MQTT Discovery integrado para SAI Chloride Ondyne por RS-232"
 

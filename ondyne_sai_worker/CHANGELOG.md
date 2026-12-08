@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.8.2
+- Actualizacion de la imagen base en `build.yaml` de `alpine3.18` (Python 3.11, EOL) a `python:3.12-alpine` oficial multi-arquitectura (`amd64` y `aarch64`), manteniendo `paho-mqtt==1.6.1`.
+- Optimizacion del `Dockerfile`: eliminacion de `gcc`, `musl-dev` y `python3-dev` (innecesarios al ser `paho-mqtt` Python puro), reduciendo drasticamente el tamano final de la imagen.
+- Verificacion de compatibilidad con Python 3.12 y de los 13 escenarios de prueba unitaria (`test_ondyne_worker.py`).
+
 ## 2.8.1
 - Aislamiento completo del complemento: la cache atomica pasa de `/config/ondyne_sai/sai_cache.json` al almacenamiento privado `/data/sai_cache.json`, sin dejar ningun archivo externo en `/config`.
 - Eliminacion del bloque `map:` en `config.yaml` (resuelve la advertencia de Supervisor sobre la opcion obsoleta `config` y mejora la puntuacion de seguridad del complemento).

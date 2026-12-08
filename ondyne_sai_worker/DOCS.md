@@ -1,4 +1,4 @@
-# Documentacion del Add-on: Ondyne SAI RS-232 Worker (v2.8.1)
+# Documentacion del Add-on: Ondyne SAI RS-232 Worker (v2.8.2)
 
 Este complemento es **100 % autonomo y configurable**: se comunica por puerto serie RS-232 (1200 baudios, 8N1, modo RAW) con un SAI Chloride Power Lan (placa electronica Ondyne LP970707), autodetecta su numero de serie, firmware y potencia nominal al arrancar, mantiene su cache atomica de forma totalmente aislada dentro del almacenamiento privado del complemento (`/data/sai_cache.json`, sin escribir ningun archivo en `/config`) y **crea automaticamente el dispositivo y sus 14 entidades en Home Assistant mediante MQTT Discovery**, sin necesidad de archivos YAML externos (`/config/packages/sai.yaml`) ni scripts `command_line`.
 

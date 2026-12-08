@@ -19,5 +19,5 @@ else
     echo "AVISO: No hay puerto serie seleccionado o no está disponible: $DEVICE"
 fi
 
-echo "Iniciando Worker Ondyne SAI 2.8.1 (Aislado en /data + MQTT Discovery)..."
+echo "Iniciando Worker Ondyne SAI 2.8.2 (Aislado en /data + MQTT Discovery)..."
 exec python3 -u /ondyne_worker.py

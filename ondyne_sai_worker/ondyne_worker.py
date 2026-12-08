@@ -814,7 +814,7 @@ def main():
 
     # Crear la carpeta desde el propio worker, incluso antes de la primera lectura válida.
     os.makedirs(CACHE_DIR, exist_ok=True)
-    print("Iniciando Worker persistente de Ondyne SAI (Versión 2.8.1 - Aislado en /data + Configurable + MQTT Discovery)...", flush=True)
+    print("Iniciando Worker persistente de Ondyne SAI (Versión 2.8.2 - Aislado en /data + Configurable + MQTT Discovery)...", flush=True)
     print(f"Carpeta de caché preparada: {CACHE_DIR}", flush=True)
     print(f"Archivo de caché: {CACHE_FILE} (TTL={TTL_SECONDS}s)", flush=True)
     print(f"Puerto serie configurado: {PORT}", flush=True)
